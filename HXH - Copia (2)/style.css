@@ -1,0 +1,132 @@
+/* Reset básico e variáveis da identidade visual */
+:root {
+    --cor-fundo: #111111;
+    --cor-cartao: #1c1a19;
+    --cor-pergaminho: #eae3d2;
+    --cor-vermelho: #9e1b1b;
+    --cor-borda: #3a322d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-pergaminho);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.7;
+}
+
+/* Cabeçalho */
+.cabecalho {
+    text-align: center;
+    padding: 50px 20px 40px;
+    background: radial-gradient(circle at top, #261212 0%, var(--cor-fundo) 75%);
+    border-bottom: 3px solid var(--cor-vermelho);
+}
+
+.logo-principal {
+    max-width: 190px;
+    height: auto;
+    margin-bottom: 18px;
+    filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.8));
+}
+
+.cabecalho h1 {
+    font-size: 2.4rem;
+    letter-spacing: 5px;
+    color: var(--cor-pergaminho);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.subtitulo {
+    color: #b8af9e;
+    font-size: 1.05rem;
+    letter-spacing: 1px;
+}
+
+/* Área principal */
+.container {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Cartões de conteúdo */
+.cartao-secao {
+    background-color: var(--cor-cartao);
+    border: 1px solid var(--cor-borda);
+    border-left: 4px solid var(--cor-vermelho);
+    border-radius: 6px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.cartao-secao h2 {
+    color: var(--cor-pergaminho);
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+.cartao-secao p {
+    margin-bottom: 14px;
+    font-size: 1.05rem;
+    color: #dcd5c5;
+}
+
+.cartao-secao p:last-child {
+    margin-bottom: 0;
+}
+
+.cartao-secao strong {
+    color: #ffffff;
+}
+
+/* Exibição das imagens */
+.moldura-imagem {
+    margin-top: 22px;
+    background-color: var(--cor-fundo);
+    padding: 12px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 4px;
+    text-align: center;
+}
+
+.moldura-imagem img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 2px;
+}
+
+/* Rodapé */
+.rodape {
+    text-align: center;
+    padding: 25px 20px;
+    border-top: 1px solid var(--cor-borda);
+    color: #8a8275;
+    font-size: 0.9rem;
+    margin-top: 50px;
+}
+
+/* Ajustes para telas pequenas (celulares) */
+@media (max-width: 600px) {
+    .cabecalho h1 {
+        font-size: 1.8rem;
+        letter-spacing: 3px;
+    }
+
+    .cartao-secao {
+        padding: 20px;
+    }
+}
